@@ -12,8 +12,6 @@ Simple calculator built using HTML, CSS, and JavaScript.
 
 ## 📸 Screenshot
 
-## 📸 Screenshot
-
 ![Calculator Screenshot](./images/screenshot.png)
 
 ## 🛠 Technologies Used
